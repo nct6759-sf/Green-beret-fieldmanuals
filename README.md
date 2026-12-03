@@ -19,7 +19,7 @@ This is Noah Teutsch's collection of field guides — survival, comms, shooting,
 
 | Guide | What it teaches |
 |---|---|
-| [ESP32 Off-Grid Communication System](../your_files/esp32-mesh-comms-build-plan/esp32-mesh-comms-build-plan.pdf) (PDF) | Build a no-SIM, solar-powered LoRa mesh radio network with a drone relay — 3 nodes, ~$180–280 starter cost. |
+| [ESP32 Off-Grid Communication System](esp32-mesh-comms-build-plan.pdf) (PDF) | Build a no-SIM, solar-powered LoRa mesh radio network with a drone relay — 3 nodes, ~$180–280 starter cost. |
 | [The Jungle Antenna](jungle-antenna.md) | Build a field-expedient quarter-wave ground-plane antenna from wire and sticks — the SOG trick for reaching 30 km from the jungle. |
 | [Baofeng Handheld Radios](baofeng-radio-basics.md) | Run a UV-5R-style radio: parts, charging, frequencies, VFO vs. channel mode, squelch, saving channels — and the licensing rules. |
 
@@ -110,7 +110,7 @@ This is Noah Teutsch's collection of field guides — survival, comms, shooting,
 ## Status
 
 - **28 guides** — all written, all with a verified historical story up front. Done — Dec 3, 2026.
-- **ESP32 Off-Grid Communication System** — 16-page build plan (PDF). Done — Dec 3, 2026. The PDF lives at `../your_files/esp32-mesh-comms-build-plan/esp32-mesh-comms-build-plan.pdf` — linked here, not copied.
+- **ESP32 Off-Grid Communication System** — 16-page build plan (PDF). Done — Dec 3, 2026. The PDF lives in this repo at `esp32-mesh-comms-build-plan.pdf`.
 
 ## Notes
 

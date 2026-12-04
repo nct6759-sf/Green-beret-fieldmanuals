@@ -15,6 +15,10 @@ A jungle antenna is a field-expedient antenna built from wire, sticks, and whate
 
 It was built for jungle work because you can throw it up in a tree with wire and sticks and get real range out of a manpack FM radio.
 
+![Diagram of the finished jungle antenna: one vertical radiator, three ground legs at about 45 degrees, a stick triangle, and plastic-spoon insulators, hung from a tree branch by 550 cord](images/jungle-antenna-diagram.png)
+
+*What you're building — one radiator up, three ground legs down and out, held apart by a stick triangle, with insulators (plastic spoons work) at the corners. Length of each wire = 234 ÷ MHz (feet). Diagram drawn for this guide.*
+
 ## Why this design works
 
 **Why a wire antenna beats the whip antenna on your radio:** a radio's short whip antenna is a compromise — it is built to be small, not to reach far. This antenna is cut to exactly the right length for the frequency you are using (one quarter of the wavelength), so it radiates your signal efficiently instead of wasting it as heat. The three ground legs give the signal something to push against, which sends it outward in every direction instead of straight up into the sky. And because you hang it high in a tree, it clears the jungle canopy that would otherwise swallow your signal. Height and the right length are the whole trick — that is why a few feet of wire can reach 30 km when a whip antenna cannot reach 3 km.

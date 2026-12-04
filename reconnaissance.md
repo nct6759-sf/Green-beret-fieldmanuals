@@ -6,6 +6,18 @@ In Vietnam, the most dangerous job in the war belonged to the small reconnaissan
 
 *Reconnaissance ("recon") means going out to look, listen, and learn — then coming back to report what you found. The goal is information, not a fight. A good recon answers the commander's questions without the enemy ever knowing you were there.*
 
+![Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team in Vietnam, 1966](images/macv-sog-recon-team-meadows-1966.jpg)
+
+*Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team in Vietnam, 1966. Photo: U.S. Army, public domain (via Wikimedia Commons).*
+
+![A MACV-SOG recon team with five Montagnard soldiers and two American squad leaders, 1968](images/macv-sog-recon-team-shriver-1968.jpg)
+
+*A MACV-SOG squad and recon team — five Montagnard soldiers and two American squad leaders, including Jerry "Mad Dog" Shriver (lower left), 1968. Photo: U.S. Army, public domain (via Wikimedia Commons).*
+
+![Special Forces adviser Staff Sergeant Howard Stevens briefs a Montagnard strike force, January 1964](images/montagnard-strike-force-briefing-1964.png)
+
+*Special Forces adviser Staff Sergeant Howard Stevens briefs a Montagnard strike force before moving out against nearby Viet Cong guerrillas, January 1964. Photo: U.S. Department of the Army publication (Annual Report of the Secretary of the Army, FY 1964, p. 105), public domain.*
+
 ## The golden rule
 
 **You are there to see without being seen.** If you get into a fight, the recon has already failed — unless the fight was the only way out. Everything in this guide serves that one rule.

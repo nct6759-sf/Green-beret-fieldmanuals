@@ -6,6 +6,14 @@ In 1967, in Vietnam, Marine sniper Carlos Hathcock was hunting an enemy sniper w
 
 *Marksmanship is the skill of hitting what you aim at. Zeroing is the process of adjusting your sights so the bullet actually goes where you aim. Both are skills that anyone can learn — they are not talent, they are technique and practice.*
 
+![Montagnard commandos fire carbines on the rifle range at the Pleiyit Commando Training Center, March 5, 1963](images/montagnard-commandos-carbine-range-1963.jpg)
+
+*Montagnard commandos fire carbines on the rifle range at the Pleiyit Commando Training Center (Special Forces), March 5, 1963. Photo by PFC Jose C. Rivera, U.S. Army. Photo: U.S. Army, public domain, NARA catalog 111-CCV-450-CC22886.*
+
+![Montagnard commandos fire M3A1 submachine guns at the Pleiyit Commando Training Center, March 8, 1963](images/montagnard-commandos-m3a1-range-1963.jpg)
+
+*Montagnard commandos fire M3A1 submachine guns at the Pleiyit Commando Training Center (Special Forces), March 8, 1963. Photo by PFC Jose C. Rivera, U.S. Army. Photo: U.S. Army, public domain, NARA catalog 111-CCV-450-CC22884.*
+
 ## The four firearm safety rules — first, always
 
 **Why safety rules come first:** a firearm is a tool that can kill. These four rules, followed together, prevent nearly every accidental shooting. Memorize them before you touch a firearm.

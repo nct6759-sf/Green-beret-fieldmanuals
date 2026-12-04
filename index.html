@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Beret Field Manuals — The Skills Library</title>
+<style>
+  :root { --olive: #3d4a2f; --olive-dark: #232b1a; --paper: #f7f5ef; --ink: #22241f; --muted: #5c6053; --line: #d8d5c8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.5; }
+  header.hero { background: var(--olive-dark); color: #f2f0e6; padding: 0 0 1.5rem; }
+  header.hero img.cover { width: 100%; max-height: 420px; object-fit: cover; display: block; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 1rem; }
+  header.hero h1 { margin: 1.25rem 0 0.25rem; font-size: 1.9rem; line-height: 1.2; }
+  header.hero p.lede { margin: 0.25rem 0 0; color: #cfd2bd; font-size: 1.05rem; }
+  header.hero p.credit { margin: 0.75rem 0 0; font-size: 0.8rem; color: #9aa08a; }
+  main { padding: 1.25rem 0 2rem; }
+  .searchbox { position: sticky; top: 0; background: var(--paper); padding: 0.75rem 0; z-index: 5; }
+  .searchbox input { width: 100%; font-size: 1.1rem; padding: 0.7rem 0.9rem; border: 2px solid var(--olive); border-radius: 8px; background: #fff; }
+  .searchbox input:focus { outline: 3px solid #8a9a6a; }
+  #result-count { color: var(--muted); font-size: 0.9rem; margin: 0.25rem 0 0.75rem; }
+  #noresults { display: none; padding: 1rem; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+  details.category { background: #fff; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 0.75rem; overflow: hidden; }
+  details.category summary { cursor: pointer; padding: 0.8rem 1rem; font-weight: 700; font-size: 1.05rem; background: #eef0e4; list-style: none; }
+  details.category summary::-webkit-details-marker { display: none; }
+  details.category summary::before { content: "\25B8  "; color: var(--olive); }
+  details.category[open ] summary::before { content: "\25BE  "; }
+  details.category summary .count { color: var(--muted); font-weight: 400; font-size: 0.9rem; }
+  .guides { padding: 0.25rem 0.5rem 0.5rem; }
+  a.guide, p.guide { display: block; padding: 0.7rem 0.6rem; border-top: 1px solid var(--line); text-decoration: none; color: inherit; }
+  a.guide:first-child { border-top: none; }
+  a.guide:hover, a.guide:focus { background: #f2f3e8; }
+  .guide-title { display: block; font-weight: 700; color: var(--olive-dark); }
+  a.guide:hover .guide-title { text-decoration: underline; }
+  .guide-desc { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 0.15rem; }
+  .guide-empty { color: var(--muted); }
+  section.photos { margin-top: 2rem; }
+  section.photos h2 { font-size: 1.25rem; border-bottom: 2px solid var(--olive); padding-bottom: 0.35rem; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.75rem; }
+  figure.photo { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  figure.photo img { width: 100%; height: 180px; object-fit: cover; display: block; }
+  figure.photo figcaption { padding: 0.6rem 0.7rem; font-size: 0.85rem; color: var(--muted); }
+  footer { border-top: 2px solid var(--olive); margin-top: 2rem; padding: 1rem 0 2rem; color: var(--muted); font-size: 0.85rem; }
+  footer a { color: var(--olive); }
+  @media (max-width: 560px) { header.hero h1 { font-size: 1.5rem; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="cover" src="images/macv-sog-recon-team-meadows-1966.jpg" alt="Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team in Vietnam, 1966">
+  <div class="wrap">
+    <h1>Green Beret Field Manuals</h1>
+    <p class="lede">Practical skills, taught plain. Real history, real methods, no jargon.</p>
+    <p class="credit">Cover: Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team, Vietnam, 1966. U.S. Army photo, public domain.</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="searchbox">
+    <input id="search" type="search" placeholder="Search the library — try &quot;knots&quot;, &quot;radio&quot;, &quot;medical&quot;&hellip;" aria-label="Search the guides">
+    <p id="result-count">29 guides and build plans</p>
+  </div>
+  <p id="noresults">No guides match that search. Try a different word — or browse the categories below.</p>
+    <details class="category" open>
+      <summary>Comms &amp; Signal <span class="count">(3)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/esp32-mesh-comms-build-plan.pdf" data-search="esp32 off-grid communication system build a no-sim, solar-powered lora mesh radio network with a drone relay — 3 nodes, ~$180–280 starter cost. comms &amp; signal">
+        <span class="guide-title">ESP32 Off-Grid Communication System</span>
+        <span class="guide-desc">Build a no-SIM, solar-powered LoRa mesh radio network with a drone relay — 3 nodes, ~$180–280 starter cost.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/jungle-antenna.md" data-search="the jungle antenna build a field-expedient quarter-wave ground-plane antenna from wire and sticks — the sog trick for reaching 30 km from the jungle. comms &amp; signal">
+        <span class="guide-title">The Jungle Antenna</span>
+        <span class="guide-desc">Build a field-expedient quarter-wave ground-plane antenna from wire and sticks — the SOG trick for reaching 30 km from the jungle.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/baofeng-radio-basics.md" data-search="baofeng handheld radios run a uv-5r-style radio: parts, charging, frequencies, vfo vs. channel mode, squelch, saving channels — and the licensing rules. comms &amp; signal">
+        <span class="guide-title">Baofeng Handheld Radios</span>
+        <span class="guide-desc">Run a UV-5R-style radio: parts, charging, frequencies, VFO vs. channel mode, squelch, saving channels — and the licensing rules.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Survival <span class="count">(11)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/atlatl.md" data-search="the atlatl make a spear-thrower and darts from wood, and throw far enough and hard enough to hunt with. survival">
+        <span class="guide-title">The Atlatl</span>
+        <span class="guide-desc">Make a spear-thrower and darts from wood, and throw far enough and hard enough to hunt with.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/reconnaissance.md" data-search="reconnaissance plan, move, observe, and report without being seen — the sog recon team&#x27;s job, in plain steps. survival">
+        <span class="guide-title">Reconnaissance</span>
+        <span class="guide-desc">Plan, move, observe, and report without being seen — the SOG recon team&#x27;s job, in plain steps.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/edible-and-poisonous-plants-and-animals.md" data-search="edible &amp; poisonous flora and fauna the universal edibility test, texas/central-us edibles, poisonous look-alikes, and the golden rule: never eat what you can&#x27;t positively identify. survival">
+        <span class="guide-title">Edible &amp; Poisonous Flora and Fauna</span>
+        <span class="guide-desc">The universal edibility test, Texas/central-US edibles, poisonous look-alikes, and the golden rule: never eat what you can&#x27;t positively identify.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/scavengers-guide.md" data-search="the scavenger&#x27;s guide strip abandoned vehicles, appliances, and generators for fuel, copper, batteries, and parts — safely — and what to make from them. survival">
+        <span class="guide-title">The Scavenger&#x27;s Guide</span>
+        <span class="guide-desc">Strip abandoned vehicles, appliances, and generators for fuel, copper, batteries, and parts — safely — and what to make from them.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/austere-conditioning.md" data-search="austere conditioning get strong with nothing: bodyweight movements, improvised weights, a weekly routine, and how to keep progressing. survival">
+        <span class="guide-title">Austere Conditioning</span>
+        <span class="guide-desc">Get strong with nothing: bodyweight movements, improvised weights, a weekly routine, and how to keep progressing.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/land-navigation.md" data-search="land navigation read a topo map, use a compass, handle declination, take an azimuth, and find your position by resection — from zero. survival">
+        <span class="guide-title">Land Navigation</span>
+        <span class="guide-desc">Read a topo map, use a compass, handle declination, take an azimuth, and find your position by resection — from zero.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/knots.md" data-search="the complete knots guide every knot for every situation, organized by what it&#x27;s for — stoppers, loops, hitches, bends, lashings, and rescue knots. survival">
+        <span class="guide-title">The Complete Knots Guide</span>
+        <span class="guide-desc">Every knot for every situation, organized by what it&#x27;s for — stoppers, loops, hitches, bends, lashings, and rescue knots.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/water-purification-and-procurement.md" data-search="water purification &amp; procurement find water, then clarify, filter, and disinfect it — boiling, chemicals, filters, solar — and what to do when there&#x27;s no water at all. survival">
+        <span class="guide-title">Water Purification &amp; Procurement</span>
+        <span class="guide-desc">Find water, then clarify, filter, and disinfect it — boiling, chemicals, filters, solar — and what to do when there&#x27;s no water at all.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/mountaineering-and-rappelling.md" data-search="mountaineering &amp; rappelling rope, harness, anchors, belaying, rappelling, and ascending — with the safety rules that keep you alive. survival">
+        <span class="guide-title">Mountaineering &amp; Rappelling</span>
+        <span class="guide-desc">Rope, harness, anchors, belaying, rappelling, and ascending — with the safety rules that keep you alive.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/austere-marine-survival.md" data-search="austere marine survival survive open water with minimal gear: cold shock, flotation, hypothermia, water at sea, signaling, and getting ashore. survival">
+        <span class="guide-title">Austere Marine Survival</span>
+        <span class="guide-desc">Survive open water with minimal gear: cold shock, flotation, hypothermia, water at sea, signaling, and getting ashore.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/improvised-fishing.md" data-search="improvised fishing fish with nothing: improvised hooks, line, bait, hand lines, trotlines, traps, spearing, and cleaning the catch. survival">
+        <span class="guide-title">Improvised Fishing</span>
+        <span class="guide-desc">Fish with nothing: improvised hooks, line, bait, hand lines, trotlines, traps, spearing, and cleaning the catch.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Shooting <span class="count">(1)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/marksmanship-and-zeroing.md" data-search="basic marksmanship &amp; zeroing the four safety rules, the fundamentals, rifle and pistol positions, and how to zero a rifle and a pistol step by step. shooting">
+        <span class="guide-title">Basic Marksmanship &amp; Zeroing</span>
+        <span class="guide-desc">The four safety rules, the fundamentals, rifle and pistol positions, and how to zero a rifle and a pistol step by step.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Combatives <span class="count">(2)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/hand-to-hand-combat.md" data-search="basic hand-to-hand combat stance, guard, footwork, strikes, blocking, getting out of grabs, falling safely — and avoiding the fight first. combatives">
+        <span class="guide-title">Basic Hand-to-Hand Combat</span>
+        <span class="guide-desc">Stance, guard, footwork, strikes, blocking, getting out of grabs, falling safely — and avoiding the fight first.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/knife-fighting.md" data-search="knife fighting &amp; knife defense grip, guard, footwork, angles of attack and defense, defending against a knife — self-defense framing, with the legal note. combatives">
+        <span class="guide-title">Knife Fighting &amp; Knife Defense</span>
+        <span class="guide-desc">Grip, guard, footwork, angles of attack and defense, defending against a knife — self-defense framing, with the legal note.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Tactics <span class="count">(1)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/patrolling-and-react-to-contact.md" data-search="basic patrolling &amp; react to contact patrol formations and roles, movement, hand signals, actions on contact, breaking contact, and rally points. tactics">
+        <span class="guide-title">Basic Patrolling &amp; React to Contact</span>
+        <span class="guide-desc">Patrol formations and roles, movement, hand signals, actions on contact, breaking contact, and rally points.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Medical <span class="count">(4)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/basic-medical.md" data-search="basic medical / field first aid march in plain words: stop massive bleeding, airway, breathing, shock, splints, burns, heat and cold injuries, and what goes in an ifak. medical">
+        <span class="guide-title">Basic Medical / Field First Aid</span>
+        <span class="guide-desc">MARCH in plain words: stop massive bleeding, airway, breathing, shock, splints, burns, heat and cold injuries, and what goes in an IFAK.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/tccc-multiple-casualties.md" data-search="tccc for multiple casualties tactical combat casualty care across several patients: the three phases, triage, casualty collection points, movement, and documentation. medical">
+        <span class="guide-title">TCCC for Multiple Casualties</span>
+        <span class="guide-desc">Tactical Combat Casualty Care across several patients: the three phases, triage, casualty collection points, movement, and documentation.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/field-pharmacology.md" data-search="field pharmacology the common field medications by category — what each does, what it&#x27;s for, side effects, and warnings — grounded in the merck manual. educational reference, not a prescribing guide. medical">
+        <span class="guide-title">Field Pharmacology</span>
+        <span class="guide-desc">The common field medications by category — what each does, what it&#x27;s for, side effects, and warnings — grounded in the Merck Manual. Educational reference, not a prescribing guide.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/suturing.md" data-search="suturing when to suture and when not to, the kit, sterile technique, the simple interrupted suture step by step, removal, and aftercare. medical">
+        <span class="guide-title">Suturing</span>
+        <span class="guide-desc">When to suture and when not to, the kit, sterile technique, the simple interrupted suture step by step, removal, and aftercare.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Vehicles &amp; Mechanics <span class="count">(1)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/basic-vehicle-mechanics.md" data-search="basic vehicle mechanics how an engine works in plain words, routine maintenance, diagnosing problems by symptom, jump-starting, and atv/four-wheeler specifics. vehicles &amp; mechanics">
+        <span class="guide-title">Basic Vehicle Mechanics</span>
+        <span class="guide-desc">How an engine works in plain words, routine maintenance, diagnosing problems by symptom, jump-starting, and ATV/four-wheeler specifics.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Unconventional Warfare <span class="count">(1)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/subversion-and-sabotage.md" data-search="subversion &amp; sabotage the oss simple sabotage field manual as doctrine: what subversion and sabotage are, the principles, and why a lone survivor would need to understand them. doctrinal and historical only. unconventional warfare">
+        <span class="guide-title">Subversion &amp; Sabotage</span>
+        <span class="guide-desc">The OSS Simple Sabotage Field Manual as doctrine: what subversion and sabotage are, the principles, and why a lone survivor would need to understand them. Doctrinal and historical only.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Food &amp; Butchering <span class="count">(2)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/livestock-slaughtering.md" data-search="livestock slaughtering humane dispatch, bleeding, skinning, gutting, and cooling for cattle, pigs, sheep/goats, and poultry — with the disease signs that mean &quot;don&#x27;t eat it.&quot; food &amp; butchering">
+        <span class="guide-title">Livestock Slaughtering</span>
+        <span class="guide-desc">Humane dispatch, bleeding, skinning, gutting, and cooling for cattle, pigs, sheep/goats, and poultry — with the disease signs that mean &quot;don&#x27;t eat it.&quot;</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/food-preservation-drying-pickling-salting.md" data-search="food preservation — drying, pickling &amp; salting dry, pickle, and salt food so it keeps: jerky, sun and smoke drying, vinegar and fermented pickling, brining, storage, and the botulism warning. food &amp; butchering">
+        <span class="guide-title">Food Preservation — Drying, Pickling &amp; Salting</span>
+        <span class="guide-desc">Dry, pickle, and salt food so it keeps: jerky, sun and smoke drying, vinegar and fermented pickling, brining, storage, and the botulism warning.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Escape &amp; Entry <span class="count">(1)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/lock-picking.md" data-search="lock picking how a pin tumbler lock works, single-pin picking, raking, padlocks and door locks, and the handcuff escape — own locks only, with the legal note up front. escape &amp; entry">
+        <span class="guide-title">Lock Picking</span>
+        <span class="guide-desc">How a pin tumbler lock works, single-pin picking, raking, padlocks and door locks, and the handcuff escape — own locks only, with the legal note up front.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>SERE <span class="count">(2)</span></summary>
+      <div class="guides">
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/sere-survival-evasion-resistance-escape.md" data-search="sere — survival, evasion, resistance, escape the four pillars from public doctrine only (atp 3-50.3, fm 21-76, the code of conduct, published pow accounts) — with an honest note that the real sere curriculum is classified. sere">
+        <span class="guide-title">SERE — Survival, Evasion, Resistance, Escape</span>
+        <span class="guide-desc">The four pillars from public doctrine only (ATP 3-50.3, FM 21-76, the Code of Conduct, published POW accounts) — with an honest note that the real SERE curriculum is classified.</span>
+      </a>
+      <a class="guide" href="https://github.com/nct6759-sf/Green-beret-fieldmanuals/blob/main/resistance-in-captivity.md" data-search="resistance in captivity the resistance pillar expanded: the code of conduct in plain words, endurance, the tap code, morse code, covert communication, surviving torture, and coming home alive with your integrity intact. sere">
+        <span class="guide-title">Resistance in Captivity</span>
+        <span class="guide-desc">The Resistance pillar expanded: the Code of Conduct in plain words, endurance, the tap code, Morse code, covert communication, surviving torture, and coming home alive with your integrity intact.</span>
+      </a>
+      </div>
+    </details>
+    <details class="category" open>
+      <summary>Cooking <span class="count">(0)</span></summary>
+      <div class="guides">
+      <p class="guide guide-empty"><span class="guide-title">None yet</span><span class="guide-desc">Coming soon.</span></p>
+      </div>
+    </details>
+  <section class="photos" id="photos">
+    <h2>Photos from the field</h2>
+    <p>Real photos from the history behind these guides — MACV-SOG and the Montagnards in Vietnam, and the OSS Jedburgh teams in France, 1944.</p>
+    <div class="gallery">
+      <figure class="photo">
+        <img src="images/macv-sog-recon-team-meadows-1966.jpg" alt="Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team, Vietnam, 1966." loading="lazy">
+        <figcaption>Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team, Vietnam, 1966.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/macv-sog-recon-team-shriver-1968.jpg" alt="A MACV-SOG recon team: five Montagnard soldiers and two American squad leaders, including Jerry “Mad Dog” Shriver (lower left), 1968." loading="lazy">
+        <figcaption>A MACV-SOG recon team: five Montagnard soldiers and two American squad leaders, including Jerry “Mad Dog” Shriver (lower left), 1968.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/macv-sog-blackburn-visit.jpg" alt="Col. Donald Blackburn, commander of MACV-SOG, visits a SOG field location in Vietnam." loading="lazy">
+        <figcaption>Col. Donald Blackburn, commander of MACV-SOG, visits a SOG field location in Vietnam.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/oss-jedburgh-aaron-bank-france-1944.jpg" alt="Capt. Aaron Bank (center) with his Jedburgh team near Alès, France, 1944." loading="lazy">
+        <figcaption>Capt. Aaron Bank (center) with his Jedburgh team near Alès, France, 1944.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/oss-jedburgh-williams-evans-lyon-1944.jpg" alt="Capt. Williams Evans, Jedburgh Team Jude, decorated at Place Bellecour, Lyon, September 5, 1944." loading="lazy">
+        <figcaption>Capt. Williams Evans, Jedburgh Team Jude, decorated at Place Bellecour, Lyon, September 5, 1944.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/oss-jedburgh-jean-larrieu-lyon-1944.jpg" alt="Jedburgh Jean Larrieu, decorated at Place Bellecour, Lyon, September 5, 1944." loading="lazy">
+        <figcaption>Jedburgh Jean Larrieu, decorated at Place Bellecour, Lyon, September 5, 1944.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/montagnard-commandos-carbine-range-1963.jpg" alt="Montagnard commandos fire carbines at the Pleiyit Commando Training Center, March 5, 1963." loading="lazy">
+        <figcaption>Montagnard commandos fire carbines at the Pleiyit Commando Training Center, March 5, 1963.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/montagnard-commandos-m3a1-range-1963.jpg" alt="Montagnard commandos fire M3A1 submachine guns at the Commando Training Center, March 8, 1963." loading="lazy">
+        <figcaption>Montagnard commandos fire M3A1 submachine guns at the Commando Training Center, March 8, 1963.</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="images/montagnard-strike-force-briefing-1964.png" alt="SSG Howard Stevens briefs a Montagnard strike force, January 1964." loading="lazy">
+        <figcaption>SSG Howard Stevens briefs a Montagnard strike force, January 1964.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Green Beret Field Manuals — a practical skills library by Noah Teutsch. Every guide opens with a true story from history, and every photo here is public domain: U.S. Army photographs, National Archives (NARA) images, and Wikimedia Commons public-domain dedications (CC0). The jungle antenna diagram was drawn for this guide.</p>
+    <p><a href="https://github.com/nct6759-sf/Green-beret-fieldmanuals">View the library on GitHub</a></p>
+  </div>
+</footer>
+<script>
+(function () {
+  var input = document.getElementById('search');
+  var count = document.getElementById('result-count');
+  var noresults = document.getElementById('noresults');
+  var guides = Array.prototype.slice.call(document.querySelectorAll('.guide[data-search]'));
+  var total = guides.length;
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    guides.forEach(function (g) {
+      var hit = !q || g.getAttribute('data-search').indexOf(q) !== -1;
+      g.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    document.querySelectorAll('details.category').forEach(function (cat) {
+      var anyVisible = cat.querySelectorAll('.guide[data-search]:not([style*="none"])').length > 0;
+      var hasEmpty = cat.querySelector('.guide-empty');
+      cat.style.display = (anyVisible || (!q && hasEmpty)) ? '' : 'none';
+      if (q) { cat.open = anyVisible; }
+    });
+    if (!q) {
+      document.querySelectorAll('details.category').forEach(function (cat) { cat.open = true; });
+      count.textContent = total + ' guides and build plans';
+    } else {
+      count.textContent = shown + ' of ' + total + ' match "' + input.value.trim() + '"';
+    }
+    noresults.style.display = (q && shown === 0) ? 'block' : 'none';
+  });
+})();
+</script>
+</body>
+</html>

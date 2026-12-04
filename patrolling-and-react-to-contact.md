@@ -6,6 +6,10 @@ In the early hours of July 6, 1964, a Viet Cong force of several hundred men att
 
 *Patrolling means moving as a team through an area to accomplish a task — recon, security, resupply, or search. The skills here are the foundation of small-unit movement: formations, hand signals, and what to do when you make contact with the enemy.*
 
+![Col. Donald Blackburn, commander of MACV-SOG, visits a SOG field location in Vietnam](images/macv-sog-blackburn-visit.jpg)
+
+*Col. Donald Blackburn, commander of MACV-SOG, visits a SOG field location in Vietnam. Photo: U.S. Army, public domain (via Wikimedia Commons).*
+
 ## Patrolling basics
 
 **Why patrolling has a structure:** a patrol is not a group of people walking together. It is a team where everyone has a job, everyone knows where everyone else is, and everyone knows what to do when something goes wrong. That structure is what keeps people alive when the shooting starts.

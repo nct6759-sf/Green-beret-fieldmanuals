@@ -6,6 +6,14 @@ In the summer of 1944, three-man teams from the OSS and the British SOE parachut
 
 *This guide covers the common Baofeng UV-5R-style handheld radio. Other Baofeng models (UV-82, BF-F8HP, UV-5R Plus) have nearly the same layout and the same buttons, so this guide works for them too.*
 
+![Capt. Aaron Bank (center) with his Jedburgh team near Alès, France, 1944](images/oss-jedburgh-aaron-bank-france-1944.jpg)
+
+*Near Alès, France, 1944 — Capt. Aaron Bank (center) with his Jedburgh team: Henri, the French officer; Jean, the French radio operator; and Michel, guerrilla and driver — beside a Citroën commandeered from a collaborator. Bank later founded the U.S. Army Special Forces. Photo: U.S. Army, public domain (via Wikimedia Commons).*
+
+![Capt. Williams Evans of Jedburgh Team Jude decorated with the Croix de Guerre at Place Bellecour, Lyon, September 5, 1944](images/oss-jedburgh-williams-evans-lyon-1944.jpg)
+
+*Capt. Williams Evans of Jedburgh Team Jude (codename Glamorgan) is decorated with the Croix de Guerre at Place Bellecour, Lyon, September 5, 1944, for his part in the liberation of the city. Photo: CC0 public-domain dedication (via Wikimedia Commons).*
+
 ## The legal rule first
 
 **Listening is fine. Transmitting is not always fine.** You can listen to almost any frequency with a Baofeng. But you may only **transmit** on frequencies you are licensed or authorized to use:

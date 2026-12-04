@@ -1,5 +1,9 @@
 # Green Beret Field Manuals — The Skills Library
 
+![Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team in Vietnam, 1966](images/macv-sog-recon-team-meadows-1966.jpg)
+
+*Dick Meadows (center, without hat) with his MACV-SOG reconnaissance team in Vietnam, 1966. Photo: U.S. Army, public domain (via Wikimedia Commons).*
+
 **Practical skills, taught plain. Real history, real methods, no jargon.**
 
 This is Noah Teutsch's collection of field guides — survival, comms, shooting, medicine, tactics, and every other practical skill a Green Beret actually uses — gathered in one place. Each guide is written so a total beginner can follow it: plain language, the "why" explained before any hard step, a gear list up front, and step-by-step instructions. Every guide opens with a true story from history — Special Forces, the OSS, and MACV-SOG first where one fits — showing why the skill exists and what it has cost men who lived or died by it.

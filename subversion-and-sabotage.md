@@ -6,6 +6,10 @@ In 1942, the OSS formed a small unit called Detachment 101 and sent it into Burm
 
 *What subversion and sabotage are, why they matter, and how they have been understood in unconventional warfare doctrine — from the OSS Simple Sabotage Field Manual to modern concepts. This is educational doctrine for a survival library, not an instruction to act.*
 
+![Jedburgh Jean Larrieu decorated at Place Bellecour, Lyon, September 5, 1944](images/oss-jedburgh-jean-larrieu-lyon-1944.jpg)
+
+*Jedburgh Jean Larrieu of Team Jude, decorated at Place Bellecour, Lyon, September 5, 1944 — the Special Forces ("SF") shoulder patch of the Jedburghs is visible on his right sleeve. Photo: CC0 public-domain dedication (via Wikimedia Commons).*
+
 ## Read this first — the legal note
 
 **Sabotage outside lawful armed conflict under proper authority is a serious crime.** Destroying infrastructure, disrupting public services, or harming people in peacetime is illegal and can result in severe criminal penalties, including federal charges. **This guide is educational doctrine for a survival library.** It explains what subversion and sabotage are, how they have been understood historically, and why a lone survivor or small group in a collapse situation would need to understand these concepts. It is not an instruction to commit sabotage in normal life. The framing Noah gave for this guide is: **strictly for surviving an apocalyptic or collapse situation, not for malicious use in normal life.**
